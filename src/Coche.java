@@ -23,6 +23,7 @@ public class Coche extends Thread{
 
     @Override
     public void run() {
+
         System.out.println(nombre + " ha arrancado de la salida");
         while (distanciaRecorrida < distanciaMeta) {
 
